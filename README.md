@@ -1,150 +1,129 @@
-# 🎧 boAt Sales & Customer Analytics Dashboard  
-### 📊 SQL + Power BI | End-to-End Business Intelligence Project  
-
+<!-- Animated Typing Header -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Tool-SQL-blue?style=for-the-badge&logo=mysql">
-  <img src="https://img.shields.io/badge/Tool-PowerBI-yellow?style=for-the-badge&logo=powerbi">
-  <img src="https://img.shields.io/badge/Domain-E--Commerce-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Level-Advanced-red?style=for-the-badge">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=900&lines=boAt+Sales+%26+Customer+Analytics+Dashboard;SQL+%2B+Power+BI+Business+Intelligence;End-to-End+Data+Analytics+Project;Built+by+Deepak+Kumar" />
 </p>
 
 ---
 
-## 🔍 Project Overview  
-
-This project presents a **comprehensive business analytics dashboard for boAt**, built using **SQL and Power BI**, focusing on:
-
-- 📈 Sales Performance  
-- 🧑‍🤝‍🧑 Customer Behavior  
-- 📦 Fulfillment Efficiency  
-- ⭐ Customer Sentiment Analysis  
-
-The dashboard analyzes **2024 & 2025 transactional data** and transforms raw business data into **actionable insights** for strategic decision-making.
+<p align="center">
+  <img src="https://img.shields.io/badge/Revenue-₹126M-00C853?style=for-the-badge&logo=moneygram">
+  <img src="https://img.shields.io/badge/Orders-22K-2979FF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Customers-12K-FF6D00?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Repeat_Rate-54.47%25-8E24AA?style=for-the-badge">
+</p>
 
 ---
 
-# 🧠 Executive Summary & Key KPIs  
-
-![Executive Dashboard](https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132351.png)
-
-## 📌 Key Business KPIs
-
-| Metric | Value |
-|--------|--------|
-| 💰 Total Revenue | ₹126M |
-| 🛒 Total Orders | 22K |
-| 📦 Total Units Sold | 89K |
-| 👥 Total Customers | 12K |
-| 🔁 Repeat Customer Rate | 54.47% |
-| 🧾 Average Order Value | ₹2.5K |
-
-### 🔎 Executive Insights
-
-- Strong performance with **₹126M revenue**
-- **High retention (54.47%)** indicates brand loyalty
-- Revenue slightly declines in **Q4**
-- Online marketplaces dominate sales
-- Strong upselling & repeat purchase potential
+# 🎧 boAt Sales & Customer Analytics Dashboard  
+### 📊 SQL + Power BI | Business Intelligence | 2024–2025 Analysis  
 
 ---
 
-# 📈 Revenue & Product Insights  
+## 🌟 Project Overview  
 
-![Revenue Dashboard](https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132425.png)
+This project transforms raw transactional data into **actionable business intelligence insights** using:
 
-### 💡 Insights
+⚙ **MySQL (Data Cleaning & Transformation)**  
+📊 **Power BI (Dashboard & DAX Measures)**  
+📈 **Advanced KPI Modeling**  
 
-- 🥇 **Amazon** contributes ₹79M+ revenue  
-- 🥈 Quick Commerce & Flipkart follow  
-- 💳 **UPI** is the most preferred payment method  
-- ⌚ Smart Watches & 🎧 Wireless Audio lead revenue  
-
----
-
-# 🧑‍🤝‍🧑 Customer Profile & Trends  
-
-![Customer Dashboard](https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132457.png)
-
-### 📊 Insights
-
-- 👤 Average Age: 31 years  
-- 👩 Female customers (7K) > Male customers (5K)  
-- 🌍 Top States: UP, Maharashtra, Gujarat  
-- 🎯 25–34 age group dominates  
-- 🔁 Strong repeat purchase behavior  
+The dashboard provides a **360° business view** covering revenue, customers, fulfillment, and sentiment analysis.
 
 ---
 
-# 📦 Fulfillment & Return Analysis  
+# 🧠 Executive Dashboard  
 
-![Fulfillment Dashboard](https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132524.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132351.png" width="90%">
+</p>
 
-### 🚚 Operational Metrics
+## 🔥 Key Highlights
 
-| Metric | Value |
-|--------|--------|
-| Delivered Orders | 18K |
-| Returns | 1.2K |
-| Return Rate | 5.35% |
-| Cancellation Rate | 4.86% |
-| Avg Delivery Time | 4 Days |
-
-### 🔎 Insights
-
-- Retail & Social Media channels show higher returns  
-- Personal Care & Smart Accessories show higher cancellations  
-- Most refunds approved  
-- Delivery SLA maintained within 4 days  
+✔ ₹126M Revenue across 22K Orders  
+✔ 54.47% Repeat Customer Rate  
+✔ Strong Online Marketplace Contribution  
+✔ Q4 Revenue Dip Identified  
+✔ High Upselling Potential  
 
 ---
 
-# ⭐ Customer Reviews & Sentiment Analysis  
+# 📈 Revenue & Product Performance  
 
-![Reviews Dashboard](https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132548.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132425.png" width="90%">
+</p>
 
-### 📌 Review Insights
+### 💡 Business Insights
 
-- ⭐ Average Rating: 4.0  
-- 👍 337 Positive Reviews  
-- 👎 Minimal Negative Feedback  
-- ⌚ Smart Watches & Soundbars highly rated  
-- Sentiment aligns with sales trend (Q4 dip observed)
-
----
-
-# 🧰 Tools & Technologies  
-
-| Tool | Purpose |
-|------|----------|
-| MySQL / SQL | Data Cleaning & Transformation |
-| Power BI | Dashboard & DAX Calculations |
-| GitHub | Version Control & Documentation |
+🥇 Amazon generates ₹79M+ revenue  
+🥈 Quick Commerce & Flipkart follow  
+💳 UPI dominates payment methods  
+⌚ Smart Watches & Wireless Audio lead sales  
 
 ---
 
-# 🎯 Business Impact  
+# 👥 Customer Intelligence  
 
-This dashboard enables:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132457.png" width="90%">
+</p>
 
-✔ Channel-wise revenue optimization  
-✔ Product performance monitoring  
-✔ Customer retention tracking  
-✔ Inventory planning improvements  
-✔ Return & cancellation reduction  
-✔ Delivery performance evaluation  
+### 📊 Customer Patterns
+
+👤 Avg Age: 31 Years  
+👩 Female Customers > Male Customers  
+🌍 Top States: UP, Maharashtra, Gujarat  
+🎯 25–34 age group dominant  
 
 ---
 
-# 👨‍💻 About the Author  
+# 📦 Fulfillment & Operations  
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132524.png" width="90%">
+</p>
+
+🚚 Avg Delivery Time: 4 Days  
+📦 Return Rate: 5.35%  
+❌ Cancellation Rate: 4.86%  
+💰 Majority Refunds Approved  
+
+---
+
+# ⭐ Customer Sentiment Analytics  
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deepak747949/boat-sales-customer-analytics-dashboard/main/Screenshot%202026-02-19%20132548.png" width="90%">
+</p>
+
+⭐ Avg Rating: 4.0  
+👍 337 Positive Reviews  
+📉 Q4 Review Dip Observed  
+🏆 Smart Watches Highly Rated  
+
+---
+
+# 🎯 Business Value Delivered  
+
+🚀 Revenue Optimization  
+📊 Channel Performance Tracking  
+👥 Customer Retention Insights  
+📦 Return & Cancellation Reduction  
+⚡ Operational Efficiency Monitoring  
+
+---
+
+# 👨‍💻 About Me  
 
 **Deepak Kumar**  
 🎓 MCA (Data Analytics)  
 📊 Data Analytics Enthusiast  
-💡 Skilled in SQL, Power BI, Python, Excel  
+💡 SQL | Power BI | Python | Excel  
 
 🔗 GitHub: https://github.com/Deepak747949  
 
 ---
 
-# ⭐ If you found this project helpful  
-Give it a ⭐ on GitHub and feel free to connect!
+<p align="center">
+  ⭐ If you like this project, give it a star and connect with me!
+</p>
